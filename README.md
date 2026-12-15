@@ -4,7 +4,7 @@ A modern, responsive CAGR (Compound Annual Growth Rate) Calculator built with Re
 
 ## Live Demo
 
-[View Live Calculator](https://your-project.vercel.app)
+[View Live Calculator](https://cagrcalculator-alpha.vercel.app/)
 
 ## Features
 
